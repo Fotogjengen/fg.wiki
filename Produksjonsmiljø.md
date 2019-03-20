@@ -18,6 +18,6 @@ Databasen er opprettet med
 
 `psql fg_web_2019`
 
-`ALTER USER fg_web_2019 WITH ENCRYPTED PASSWORD '<passord>';`
+`ALTER USER fg_prod_owner WITH ENCRYPTED PASSWORD '<passord>';`
 
 `GRANT ALL PRIVILEGES ON DATABASE fg_web_2019 TO fg_web_owner;`
