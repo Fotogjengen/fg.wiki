@@ -13,7 +13,11 @@ For å starte uwsgi-instansen på nytt (altså, restarte django på folkemunne) 
 Databasen er opprettet med
 
 `createuser --no-superuser fg_prod_owner`
+
 `createdb --if-not-exists fg_web_2019`
+
 `psql fg_web_2019`
+
 `ALTER USER fg_web_2019 WITH ENCRYPTED PASSWORD '<passord>';`
+
 `GRANT ALL PRIVILEGES ON DATABASE fg_web_2019 TO fg_web_owner;`
