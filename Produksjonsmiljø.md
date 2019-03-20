@@ -5,7 +5,7 @@ Applikasjonen har en apache og en uwsgi-instans på cirkus. Disse finnes hhv i
 
 `/etc/apache2/sites-availible/fg-beta.samfundet.no.conf`
 
-For å starte uwsgi-instansen på nytt (altså, restarte django på folkemunne) kan man gjøre 
+For å starte uwsgi-instansen på nytt (altså, restarte djan50YG9Aq8go på folkemunne) kan man gjøre 
 
 `touch /var/www/samfundet.no/fg-beta/reload`
 
@@ -21,3 +21,5 @@ Databasen er opprettet med
 `ALTER USER fg_prod_owner WITH ENCRYPTED PASSWORD '<passord>';`
 
 `GRANT ALL PRIVILEGES ON DATABASE fg_web_2019 TO fg_web_owner;`
+
+Credentials til produksjonmiljøet finnes i `src/django_backend/fg/local_settings.py`
