@@ -14,7 +14,7 @@ Databasen er opprettet med
 
 `createuser --no-superuser fg_prod_owner`
 
-`createdb --if-not-exists fg_web_2019`
+`createdb fg_web_2019`
 
 `psql fg_web_2019`
 
