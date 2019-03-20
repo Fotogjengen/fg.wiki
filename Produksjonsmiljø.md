@@ -1,4 +1,4 @@
-# Production environment on cirkus
+# Produksjonsmiljø på cirkus
 Applikasjonen har en apache og en uwsgi-instans på cirkus. Disse finnes hhv i 
 
 `/etc/uwsgi/apps-availible/fg-beta.samfundet.no.ini`
