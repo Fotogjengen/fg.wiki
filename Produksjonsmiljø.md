@@ -23,3 +23,9 @@ Databasen er opprettet med
 `GRANT ALL PRIVILEGES ON DATABASE fg_web_2019 TO fg_web_owner;`
 
 Credentials til produksjonmiljøet finnes i `src/django_backend/fg/local_settings.py`
+
+# Deployment
+Frem til deployment er helt automatisert kan man gjøre deploy med å
+1. Hente inn nyeste kode
+2. Reloade uwsgi
+3. Kjøre `/var/www/samfundet.no/fg-beta/deploy_frontend.sh`
