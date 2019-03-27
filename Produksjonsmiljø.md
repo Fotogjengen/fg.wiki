@@ -5,7 +5,7 @@ Applikasjonen har en apache og en uwsgi-instans på cirkus. Disse finnes hhv i
 
 `/etc/apache2/sites-availible/fg-beta.samfundet.no.conf`
 
-For å starte uwsgi-instansen på nytt (altså, restarte djan50YG9Aq8go på folkemunne) kan man gjøre 
+For å starte uwsgi-instansen på nytt (altså, restarte django på folkemunne) kan man gjøre 
 
 `touch /var/www/samfundet.no/fg-beta/reload`
 
