@@ -9,6 +9,8 @@ For å starte uwsgi-instansen på nytt (altså, restarte djan50YG9Aq8go på folk
 
 `touch /var/www/samfundet.no/fg-beta/reload`
 
+I `src/django_backend/fg/local_settings.py` overskriver man settings fra repoet. Her må man manuelt inn og endre på serveren per nå.
+
 # Database
 Databasen er opprettet med
 
