@@ -29,3 +29,6 @@ Frem til deployment er helt automatisert kan man gjøre deploy med å
 1. Hente inn nyeste kode
 2. Reloade uwsgi
 3. Kjøre `/var/www/samfundet.no/fg-beta/deploy_frontend.sh`
+
+# Management
+For å benytte seg av djangoskallet med local_settings må man gi path til modulen som et argument. Det kan man gjøre med `python manage.py [cmd] settings=fg.local_settings`
